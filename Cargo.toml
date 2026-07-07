@@ -1,0 +1,10 @@
+[package]
+name = "do-not-sleep"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4"
+crossterm = "0.27"
+ctrlc = "3.4"
+zbus = { version = "5", features = ["blocking-api"] } # Native D-Bus bindings
